@@ -1,6 +1,6 @@
 import requests
 
-#pt one core program and cli
+#pt one core program and 
 def get_pokemon_data(limit=20):
   url = f"https://pokeapi.co/api/v2/pokemon/{limit}"
 
