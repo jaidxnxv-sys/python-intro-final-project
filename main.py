@@ -1,8 +1,9 @@
 import requests
 
-#pt one core program and 
+
+#pt one core program and cli
 def get_pokemon_data(limit=20):
-  url = f"https://pokeapi.co/api/v2/pokemon/{limit}"
+  url = f"https://pokeapi.co/api/v2/pokemon?limit={limit}"
 
   try:
     response = requests.get(url, timeout=10)
@@ -11,7 +12,7 @@ def get_pokemon_data(limit=20):
     data = response.json()
     pokemon_list = []
 
-    for pokemon in data["results"]:
+    for pokemon in data.get("results", []):
       pokemon_list.append({
           "name": pokemon["name"],
           "url": pokemon["url"]
@@ -34,7 +35,7 @@ def display_all_pokemon(pokemon_list):
   print()
 
   #search pokemon
-  def search_pokemon(pokemon_list):
+def search_pokemon(pokemon_list):
     search_term = input("Search Pokemon: ").lower()
 
     found = False
