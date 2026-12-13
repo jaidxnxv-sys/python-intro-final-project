@@ -43,8 +43,8 @@ def search_pokemon(pokemon_list):
     for pokemon in pokemon_list:
       if pokemon["name"] == search_term:
         print("\nPokemon Found!")
-        print(f"Name: {pokemon["name"].title()}")
-        print(f"URL: {pokemon["url"]}")
+        print(f"Name: {pokemon['name'].title()}")
+        print(f"URL: {pokemon['url']}")
         found = True
 
     if not found:
