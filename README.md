@@ -37,7 +37,6 @@ Describe what happens when the program runs — what prompt(s) appear and what t
 
 ## CLI Interactions
 
-Describe each interaction your CLI supports. For example:
 - 1. View all Pokemon
 Displays all pokemon from the API in a formatted list
 - 2. Search for a Pokemon
