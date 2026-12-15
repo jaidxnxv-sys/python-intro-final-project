@@ -1,5 +1,7 @@
 import requests
 import matplotlib.pyplot as plt
+import os 
+from datetime import datetime
 
 #fetch data return list
 def fetch_pokemon_data(limit=20):
@@ -75,7 +77,7 @@ def create_height_chart(pokemon_list):
   names = [pokemon["name"].title() for pokemon in pokemon_list]
   heights = [pokemon["height"] for pokemon in pokemon_list]
 
-  tallest_heights = max(heights)
+  tallest_height = max(heights)
 
   colors = []
 
@@ -95,6 +97,15 @@ def create_height_chart(pokemon_list):
 
   plt.xticks(rotation=45)
   plt.tight_layout()
+  #chart date
+  chart_date = datetime.now().strftime("%m/%d/%Y")
+  plt.figtext(
+    0.01, 0.01,
+    f"Chart created: {chart_date}",
+    fontsize=9,
+    ha="left"
+  )
+
   plt.show()
 
 #diplay
