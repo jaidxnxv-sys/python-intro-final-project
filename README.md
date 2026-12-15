@@ -53,7 +53,7 @@ Exit the program.
 
 
 ## Option A Extention
-This project completes the Option A: Visualization extension by generating a bar chart of Pokemon heights using Matplotlib. The chart highlights the tallest Pokemon, displays the chart creation date, and is saved as 'pokemon_heights_png. [video link.]
+This project completes the Option A: Visualization extension by generating a bar chart of Pokemon heights using Matplotlib. The chart highlights the tallest Pokemon, displays the chart creation date, and is saved as 'pokemon_heights_png. [video link.https://www.loom.com/share/6f102ef5df764c9d963c5f0cafba83be]
 
 ## Visualization
 The chart is automatically saved as 'pokemon_heights.png' when the user selects the Height Chart option from the menu.
