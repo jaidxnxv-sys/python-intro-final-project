@@ -39,7 +39,7 @@ def fetch_pokemon_data(limit=20):
 def display_all_pokemon(pokemon_list):
   print("\n=== Pokedex ===")
 
-  for pokemon in pokemon list:
+  for pokemon in pokemon_list:
     print(
         f"Name: {pokemon['name']}\n"
         f"Height: {pokemon['height']}\n"
@@ -54,12 +54,13 @@ def search_pokemon(pokemon_list):
   for pokemon in pokemon_list:
 
     if pokemon["name"] == search_name:
+      
 
-    print("\nPokemon Found!")
-    print(f"Name: {pokemon['name'].title()}")
-    print(f"Height: {pokemon['height']}")
-    print(f"Weight: {pokemon['weight']}")
-    print(f"Base Experience: {pokemon['base_experience']}")
+      print("\nPokemon Found!")
+      print(f"Name: {pokemon['name'].title()}")
+      print(f"Height: {pokemon['height']}")
+      print(f"Weight: {pokemon['weight']}")
+      print(f"Base Experience: {pokemon['base_experience']}")
     return
 
   print(f"Pokemon not found.")
@@ -68,7 +69,7 @@ def search_pokemon(pokemon_list):
 def show_tallest_pokemon(pokemon_list):
   tallest = max(pokemon_list, key=lambda x: x["height"])
 
-  print("\=== Tallest Pokemon ===")
+  print("=== Tallest Pokemon ===")
   print(f"Name: {tallest['name'].title()}")
   print(f"Height: {tallest['height']}")
 
@@ -124,18 +125,18 @@ def display_statistics(pokemon_list):
       / len(pokemon_list)
   )
 
-print("\n=== Statistics ===")
-print(f"Total Pokemon Loaded: {len(pokemon_list)}")
-print(
-    f"Tallest Pokemon: "
-    f"{tallest['name'].title()} ({tallest['height']})"
-)
-print(f"Average Height: {average_height:.2f}")
+  print("=== Statistics ===")
+  print(f"Total Pokemon Loaded: {len(pokemon_list)}")
+  print(
+      f"Tallest Pokemon: "
+      f"{tallest['name'].title()} ({tallest['height']})"
+  )
+  print(f"Average Height: {average_height:.2f}")
 
 #cli
 def display_menu():
 
-  print("\n=== Pokemon Data Explorer ===")
+  print("=== Pokemon Data Explorer ===")
   print("1. Display All Pokemon")
   print("2. Search Pokemon")
   print("3. Statistics")
