@@ -97,6 +97,7 @@ def create_height_chart(pokemon_list):
 
   plt.xticks(rotation=45)
   plt.tight_layout()
+
   #chart date
   chart_date = datetime.now().strftime("%m/%d/%Y")
   plt.figtext(
@@ -105,6 +106,12 @@ def create_height_chart(pokemon_list):
     fontsize=9,
     ha="left"
   )
+  
+  #save chart as png
+  filename = "pokemon_heights.png"
+  plt.savefig(filename)
+
+  print(f"\nChart saved as: {filename}")
 
   plt.show()
 
